@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشهادات - عبد المجيد حميد</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap');
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #d4af37;
+            --bg-light: #f4f4f9;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: #333;
+        }
+        nav {
+            background-color: var(--primary-color);
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+        }
+        nav a:hover { color: var(--accent-color); }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .certificate-card {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .certificate-card img {
+            width: 100%;
+            max-height: 600px;
+            object-fit: contain;
+            background: #fafafa;
+        }
+        .certificate-info {
+            padding: 20px;
+            background: #fff;
+        }
+        .btn-download {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--accent-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn-download:hover { background-color: #b8860b; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html"><i class="fas fa-arrow-right"></i> العودة للسيرة الذاتية</a>
+    </nav>
+    <div class="container">
+        <h1>الشهادات العلمية والمهنية</h1>
+        
+        <div class="certificate-card">
+            <img src="certificate_grad.png" alt="شهادة تخرج المعهد الوطني للعلوم والتقنية">
+            <div class="certificate-info">
+                <h3>شهادة تخرج - المعهد الوطني للعلوم والتقنية</h3>
+                <p>تكنولوجيا المعلومات وأمن الشبكات (2021 - 2024)</p>
+                <a href="certificate_grad.png" download class="btn-download">
+                    <i class="fas fa-download"></i> تحميل الشهادة الأصلية
+                </a>
+            </div>
+        </div>
+
+        <!-- يمكن إضافة المزيد من الشهادات هنا بنفس التنسيق -->
+    </div>
+</body>
+</html>
